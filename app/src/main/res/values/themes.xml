@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.BasicAplications" parent="Theme.MaterialComponents.Light" />
+</resources>

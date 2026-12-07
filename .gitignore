@@ -1,0 +1,71 @@
+# ==========================================
+# Android & Gradle Build Artifacts
+# ==========================================
+*.iml
+.gradle/
+build/
+**/build/
+captures/
+.navigation/
+.externalNativeBuild/
+.cxx/
+output-metadata.json
+
+# Built application files & packages
+*.apk
+*.aab
+*.ap_
+*.aab_
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+debug/
+
+# ==========================================
+# Local Configuration & Secrets
+# ==========================================
+local.properties
+*.keystore
+*.jks
+key.properties
+*.env
+.env.*
+# Descomentar si no deseas versionar credenciales de Firebase:
+# google-services.json
+
+# ==========================================
+# Android Studio / IntelliJ IDEA
+# ==========================================
+.idea/
+# Si en el futuro deseas compartir runConfigurations, usa !.idea/runConfigurations/
+
+# ==========================================
+# AI / Agent Local Workspace
+# ==========================================
+.agent/
+
+# ==========================================
+# Logs, Profiling & Crash Reports
+# ==========================================
+*.log
+*.hprof
+hs_err_pid*
+replay_pid*
+
+# ==========================================
+# OS Generated Files (macOS / Windows / Linux)
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+*~
